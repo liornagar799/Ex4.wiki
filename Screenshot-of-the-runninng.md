@@ -14,4 +14,4 @@ There is a line of game data:
 **number of moves:** the number of steps of the agents
 **grade:** the cumulative score of the agents
 
-https://www.youtube.com/watch?v=Ls0hcbgBw98&ab_channel=%D7%A8%D7%96%D7%90%D7%9C%D7%91%D7%96
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Ls0hcbgBw98" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
