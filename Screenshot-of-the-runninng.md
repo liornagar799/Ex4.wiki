@@ -14,4 +14,4 @@ There is a line of game data:
 **number of moves:** the number of steps of the agents
 **grade:** the cumulative score of the agents
 
-[![Everything Is AWESOME](https://github.com/liornagar799/Ex4/issues/1)]
+[ScreenOfGame](https://github.com/liornagar799/Ex4/issues/1)
