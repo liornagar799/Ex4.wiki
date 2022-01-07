@@ -13,3 +13,5 @@ There is a line of game data:
 **number of agents:** the amount of agents
 **number of moves:** the number of steps of the agents
 **grade:** the cumulative score of the agents
+
+![screen](https://github.com/liornagar799/Ex4/blob/main/Wiki/ScreenLevel0.mp4)
